@@ -17,7 +17,7 @@ export default function LegalNoticesPage() {
           En cumplimiento de la obligación de información, el titular de este sitio web es{" "}
           <span className={styles.strong}>Giocode</span>, con NIF{" "}
           <span className={styles.strong}>ES61745670P</span>, domicilio en{" "}
-          <span className={styles.strong}>C/ José María Codón 49, 09007 Burgos, España</span> y correo electrónico{" "}
+          <span className={styles.strong}>C/ Duque de frías 27 A, 09006 Burgos, España</span> y correo electrónico{" "}
           <span className={styles.strong}>gio@giocode.dev</span>.
         </p>
       </section>

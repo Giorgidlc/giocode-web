@@ -16,7 +16,7 @@ export default function PrivacyPage() {
         <p className={styles.p}>
           El responsable de este sitio web es <span className={styles.strong}>Giocode</span>,
           con NIF <span className={styles.strong}>ES61745670P</span> y domicilio en{" "}
-          <span className={styles.strong}>C/ José María Codón 49, 09007 Burgos, España</span>. Puedes contactarnos en{" "}
+          <span className={styles.strong}>C/ Duque de frías 27 A, 09006 Burgos, España</span>. Puedes contactarnos en{" "}
           <span className={styles.strong}>gio@giocode.dev</span>.
         </p>
       </section>
